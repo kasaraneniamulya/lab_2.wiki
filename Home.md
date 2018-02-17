@@ -14,5 +14,12 @@ Created a basic web page with menu items and search field
 
 Step3:
 Obtained JSON information with the help of available API
+![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(36).png)
+
+Step4:
+From the total JSON data I extracted description, url and urltoimage 
+(i)bit coin search
+
+
 
 
