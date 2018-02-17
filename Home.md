@@ -33,6 +33,13 @@ urltoimage:
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(27).png)
 (iii) Donald trumph search
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(28).png)
+url:
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(29).png)
+urltoimage:
+![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(30).png)
+
+Step5:
+When we click on video
+
 
 
