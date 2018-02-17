@@ -25,6 +25,7 @@ url:
 urltoimage:
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(21).png)
 (ii)Election search:
+![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(22).png)
 
 
 
