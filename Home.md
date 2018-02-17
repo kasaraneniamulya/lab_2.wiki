@@ -66,6 +66,7 @@ Step1: Designed a game board with the help of http service which loads informati
 Step2: We can start the game only when the user clicks the new game button.
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(37).png)
 Wrote a piece of code to display turn, winner and tie.
+![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(38).png)
 
 
 
