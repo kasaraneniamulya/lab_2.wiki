@@ -71,6 +71,8 @@ Wrote a piece of code to display turn, winner and tie.
 Step3: When the user makes a valid move i.e. If the user clicks on an empty square it loads images on corresponding places.
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(39).png)
 
+Step4: If same letter forms a line either horizontally or vertically or diagonally that letter wins the game.
+
 
 
 
