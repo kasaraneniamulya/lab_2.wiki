@@ -53,6 +53,7 @@ Sign in
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(33).png)
 
 Step8: Register
+![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(34).png)
 
 
 
