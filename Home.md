@@ -50,6 +50,7 @@ https://github.com/kasaraneniamulya/lab_2/blob/master/source/trumph.jpg
 
 Step7:
 Sign in
+https://github.com/kasaraneniamulya/lab_2/blob/master/source/sign_in.html
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(33).png)
 
 Step8: Register
