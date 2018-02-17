@@ -45,6 +45,7 @@ https://github.com/kasaraneniamulya/lab_2/blob/master/source/video.html
 
 Step6: When we click on us news
 https://github.com/kasaraneniamulya/lab_2/blob/master/source/us.html
+https://github.com/kasaraneniamulya/lab_2/blob/master/source/trumph.jpg
 
 
 
