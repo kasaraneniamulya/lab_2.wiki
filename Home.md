@@ -68,6 +68,9 @@ Step2: We can start the game only when the user clicks the new game button.
 Wrote a piece of code to display turn, winner and tie.
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(38).png)
 
+Step3: When the user makes a valid move i.e. If the user clicks on an empty square it loads images on corresponding places.
+
+
 
 
 
