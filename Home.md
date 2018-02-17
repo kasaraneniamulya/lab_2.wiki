@@ -54,6 +54,14 @@ Sign in
 
 Step8: Register
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(34).png)
+![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(35).png)
+
+
+                                                        Part-2
+                                          Tic-tac-toe game (Using Angular JS)
+Step1: Designed a game board with the help of http service which loads information from a JSON file.
+Step2: We can start the game only when the user clicks the new game button.
+
 
 
 
