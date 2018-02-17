@@ -38,6 +38,8 @@ url:
 urltoimage:
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(30).png)
 
+![](https://github.com/kasaraneniamulya/lab2/blob/master/Screenshot%20(44).png)
+
 Step5:
 When we click on video
 https://github.com/kasaraneniamulya/lab_2/blob/master/source/video.html
