@@ -21,10 +21,11 @@ From the total JSON data I extracted description, url and urltoimage
 (i)bit coin search
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(17).png)
 url:
-![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(18).png)
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(19).png)
 urltoimage:
-![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(20).png)
+![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(21).png)
+(ii)Election search:
+
 
 
 
