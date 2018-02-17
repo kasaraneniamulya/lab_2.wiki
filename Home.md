@@ -54,6 +54,7 @@ https://github.com/kasaraneniamulya/lab_2/blob/master/source/sign_in.html
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(33).png)
 
 Step8: Register
+https://github.com/kasaraneniamulya/lab_2/blob/master/source/register.html
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(34).png)
 ![](https://github.com/kasaraneniamulya/lab_2/blob/master/documentation/Screenshot%20(35).png)
 
